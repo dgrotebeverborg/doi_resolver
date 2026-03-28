@@ -26,6 +26,20 @@ In short: it is a **metadata comparison and quality-control tool** for research 
 - CRIS/PURE administrators
 - Researchers who want to verify publication metadata across systems
 
+## Screenshots
+
+### Resolver start
+![Resolver start](docs/screenshots/01-resolver-start.png)
+
+### Comparison view
+![Comparison view](docs/screenshots/02-comparison-view.png)
+
+### PURE update workflow
+![PURE update workflow](docs/screenshots/03-pure-update.png)
+
+### Full text and citations
+![Full text and citations](docs/screenshots/04-fulltext-citations.png)
+
 It is built for transparency:
 - you can see what was found,
 - where it came from,
