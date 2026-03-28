@@ -1,0 +1,143 @@
+{
+  "standard_journal_article": {
+    "normalized_doi": "10.1038/nature12373",
+    "publication_type": "journal-article",
+    "record_status": "active",
+    "is_retracted": false,
+    "related_identifier_count": 0,
+    "source_statuses": {
+      "crossref": "success",
+      "openalex": "success",
+      "unpaywall": "success",
+      "datacite": "success"
+    },
+    "conflict_fields": [],
+    "author_count": 1,
+    "organization_count": 0,
+    "identifier_count": 2
+  },
+  "biomedical_article": {
+    "normalized_doi": "10.1093/nar/gkab1014",
+    "publication_type": "journal-article",
+    "record_status": "active",
+    "is_retracted": false,
+    "related_identifier_count": 0,
+    "source_statuses": {
+      "crossref": "success",
+      "openalex": "success",
+      "unpaywall": "success",
+      "datacite": "success"
+    },
+    "conflict_fields": [],
+    "author_count": 1,
+    "organization_count": 0,
+    "identifier_count": 2
+  },
+  "software_dataset": {
+    "normalized_doi": "10.5281/zenodo.3727209",
+    "publication_type": "software",
+    "record_status": "active",
+    "is_retracted": false,
+    "related_identifier_count": 0,
+    "source_statuses": {
+      "crossref": "success",
+      "openalex": "success",
+      "unpaywall": "success",
+      "datacite": "success"
+    },
+    "conflict_fields": [],
+    "author_count": 1,
+    "organization_count": 0,
+    "identifier_count": 2
+  },
+  "versioned_dataset": {
+    "normalized_doi": "10.11578/dc.20190911.1",
+    "publication_type": "dataset",
+    "record_status": "active",
+    "is_retracted": false,
+    "related_identifier_count": 1,
+    "source_statuses": {
+      "crossref": "success",
+      "openalex": "success",
+      "unpaywall": "success",
+      "datacite": "success"
+    },
+    "conflict_fields": [],
+    "author_count": 1,
+    "organization_count": 0,
+    "identifier_count": 2
+  },
+  "preprint": {
+    "normalized_doi": "10.48550/arxiv.1706.03762",
+    "publication_type": "preprint",
+    "record_status": "active",
+    "is_retracted": false,
+    "related_identifier_count": 0,
+    "source_statuses": {
+      "crossref": "success",
+      "openalex": "success",
+      "unpaywall": "success",
+      "datacite": "success"
+    },
+    "conflict_fields": [],
+    "author_count": 1,
+    "organization_count": 0,
+    "identifier_count": 2
+  },
+  "retracted_article": {
+    "normalized_doi": "10.1016/s0140-6736(20)31180-6",
+    "publication_type": "journal-article",
+    "record_status": "retracted",
+    "is_retracted": true,
+    "related_identifier_count": 0,
+    "source_statuses": {
+      "crossref": "success",
+      "openalex": "success",
+      "unpaywall": "success",
+      "datacite": "success"
+    },
+    "conflict_fields": [
+      "is_retracted",
+      "journal",
+      "published_year",
+      "record_status"
+    ],
+    "author_count": 1,
+    "organization_count": 0,
+    "identifier_count": 2
+  },
+  "modern_open_access_article": {
+    "normalized_doi": "10.1038/s41598-021-96049-5",
+    "publication_type": "journal-article",
+    "record_status": "active",
+    "is_retracted": false,
+    "related_identifier_count": 0,
+    "source_statuses": {
+      "crossref": "success",
+      "openalex": "success",
+      "unpaywall": "success",
+      "datacite": "success"
+    },
+    "conflict_fields": [],
+    "author_count": 1,
+    "organization_count": 0,
+    "identifier_count": 2
+  },
+  "publisher_schema_variation": {
+    "normalized_doi": "10.1002/smll.201703838",
+    "publication_type": "journal-article",
+    "record_status": "active",
+    "is_retracted": false,
+    "related_identifier_count": 0,
+    "source_statuses": {
+      "crossref": "success",
+      "openalex": "success",
+      "unpaywall": "success",
+      "datacite": "success"
+    },
+    "conflict_fields": [],
+    "author_count": 1,
+    "organization_count": 0,
+    "identifier_count": 2
+  }
+}

@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doi-resolver-backend"
+version = "0.1.0"
+description = "Backend for DOI Resolver MVP"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.116.0",
+  "uvicorn[standard]>=0.35.0",
+  "httpx>=0.28.0",
+  "pydantic>=2.9.0",
+  "pydantic-settings>=2.5.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0",
+  "pytest-asyncio>=0.24.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = ["--strict-markers"]
+markers = [
+  "unit: deterministic unit tests with no network side effects",
+  "integration: integration tests across internal modules/services",
+  "contract: API contract tests for FastAPI routes/schemas",
+  "regression: snapshot/regression tests for known DOI outputs",
+  "pure: tests related to PURE connector/enrichment logic",
+  "pure_write: write tests against a live PURE environment (opt-in)",
+  "slow: slower tests that are not required for every local run",
+  "live_doi: integration tests against live scholarly APIs",
+]
